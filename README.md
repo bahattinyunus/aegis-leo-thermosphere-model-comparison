@@ -2,9 +2,6 @@
 
 # 🛡️ AEGIS-LEO
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ### *Autonomous Edge-AI & Physics-Informed Orbital Safety Shield*
 
 [![Version](https://img.shields.io/badge/Sürüm-v2.2.0-00d4ff?style=for-the-badge&logo=semanticrelease&logoColor=white)](CHANGELOG.md)
